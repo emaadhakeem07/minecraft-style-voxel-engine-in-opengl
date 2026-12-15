@@ -124,8 +124,11 @@ The shape of the world is controlled by constants at the top of
 
 ## Screenshots
 
+- A showcase of all the blocks: 
 ![A showcase of all the blocks](img/image1.png)
+- Terrain generation using persin noise
 ![Terrain generation using perlin noise](img/image2.png)
+- Using stencil shaders on the outline of the fish on the ground and trees
 ![Using stencil shaders on the outline of the fish on the ground and trees](img/image3.png)
+- Stencil shaders on the outline of the fish on water
 ![Stencil shaders on the outline of the fish on water](img/image4.png)
-(Add screenshots here.)
