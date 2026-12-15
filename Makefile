@@ -32,9 +32,6 @@ $(TARGET): src/main.cpp $(GLAD_OBJ) $(HEADERS)
 bin/glfw3.dll: lib/glfw3.dll
 	copy /Y lib\glfw3.dll bin\glfw3.dll >nul
 
-bin/%.png: %.png
-	copy /Y $(subst /,\,$<) $(subst /,\,$@) >nul
-
 run: all
 	cd bin && main.exe
 
