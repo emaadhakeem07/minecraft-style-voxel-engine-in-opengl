@@ -5,6 +5,8 @@ and GLSL. It generates a seeded procedural world in chunks, renders it with
 face culling and transparency, and uses the stencil buffer to help shaders
 differentiate between water and land and trees
 
+![A showcase of all the blocks](img/image1.png)
+
 ## Features
 
 ### World
